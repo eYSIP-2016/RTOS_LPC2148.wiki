@@ -9,4 +9,17 @@ Work done for the period 14/6/16 to 18/6/16:
  5. Read some manuals for RTOS.
  6. Watched videos for RTOS programming.   
  7. Wrote a RTOS code for firebird but having some issues in flashing it to the firebird which is yet to be solved.
- 8. Created a document on RTOS and its basics that is already uploaded. 
+ 8. Created a document on RTOS and its basics that is already uploaded.
+
+WORK DONE FOR THE PERIOD 19/6/16 to 5/7/16:  
+ 1. Implemented Multitasking using RTOS and ran three tasks like a counter, forward motion and buzzer beep.
+ 1. Implemented binary semaphore and mutex semaphore.
+ 1. Tried to implement dinning philosopher problem but it was not entering certain loops.
+ 1. Achieved dinning philospher problem along with my group mate.
+ 1. Implemented queue and achieved inter-process communication.
+ 1. Implemented context switching on firebird using rtos. Used LCD to show that because it was clearly visible on that.
+ 1. Started to work on the android application development to interface smartphone with firebird v.
+ 1. Saw some tutorials on android app development and installed the sdk's and the android studio.
+ 1. Stopped the app development and started to see about about adaptive cruise control using firebrd v.
+ 1. Found out that vga camera and SD interfacing is also possible.
+ 1. Partly finished documentation on multitasking will be uploading it soon.       
