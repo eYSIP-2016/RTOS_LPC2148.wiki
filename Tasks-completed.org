@@ -1,4 +1,4 @@
-Tasks completed by 2-7-2016
+Tasks completed by 5-7-2016
 1. Multitasking :Code and Documentation
 2. Semaphore:Code and Documentation
     1. Binary
@@ -7,3 +7,4 @@ Tasks completed by 2-7-2016
 3. MailBOX (Through Task Notification) : Code
 4. Queue :Code
 5. Introdution to RTOS (Documentation in MS Word) 
+6. Context switching with the help of priorities.
