@@ -24,4 +24,6 @@ week 4
 * 4/7/16 :started researching/reading about rpi and python
 * 5/7/16 : Rpi idea withheld,started working for adaptive cruise control
            found SD card can be Interfaced with the BOT.
-  
+* 6/7/16 : Trying to understand user mannual for SPI interface.,tried to find and understand sample codes for SPI      interfaace,understood the logic .
+* 7/7/16 : * Trying SPI1 communication between LPC2148 and atmega 8.
+           * No codes available which explain how the firmware inside atmega 8(slave 1 and slave 2) is working.
