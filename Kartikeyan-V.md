@@ -1,6 +1,6 @@
 Kartikeyan V
 
-Work done for the period 14/6/16 to 18/6/16:
+#  Work done for the period 14/6/16 to 18/6/16:
  
  1. Read basics about ARM.
  2. Familiarized myself with arm programming for firebird V.
@@ -11,7 +11,7 @@ Work done for the period 14/6/16 to 18/6/16:
  7. Wrote a RTOS code for firebird but having some issues in flashing it to the firebird which is yet to be solved.
  8. Created a document on RTOS and its basics that is already uploaded.
 
-WORK DONE FOR THE PERIOD 19/6/16 to 6/7/16:  
+# WORK DONE FOR THE PERIOD 19/6/16 to 6/7/16:  
  1. Implemented Multitasking using RTOS and ran three tasks like a counter, forward motion and buzzer beep.
  1. Implemented binary semaphore and mutex semaphore.
  1. Tried to implement dinning philosopher problem but it was not entering certain loops.
@@ -24,7 +24,7 @@ WORK DONE FOR THE PERIOD 19/6/16 to 6/7/16:
  1. Found out that vga camera and SD interfacing is also possible.
  1. Partly finished documentation on multitasking will be uploading it soon.
 
-  Date : 7/7/2016
+ #  Date : 7/7/2016
 1. Studied about SPI programming in ARM.
 1. Tried to understand the SPI communication in firebird V and how it is connected.
 1. Wrote code to receive the sensor data from the slave but nothing is being received.Also not both the slaves ar connected to master. There is UART communication between the two slaves and only 1 slave is connected to master using SPI1. So we have to data from both the slaves and give it to master.We are working on it now.
