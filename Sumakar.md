@@ -27,3 +27,9 @@ week 4
 * 6/7/16 : Trying to understand user mannual for SPI interface.,tried to find and understand sample codes for SPI      interfaace,understood the logic .
 * 7/7/16 : * Trying SPI1 communication between LPC2148 and atmega 8.
            * No codes available which explain how the firmware inside atmega 8(slave 1 and slave 2) is working.
+* 8/7/16 : * Trying for SPI1 communication.
+           * Started working on cruise control using available sensors(directly connected to LPC2148).
+* 9/7/16 : * Wrote code for SPI1 communication.
+           * Checked the O/P of SCK1(From left expansion slot) on CRO => no clock observed.
+           * Code is stuck on checking if all data has been transmitted.   
+  
