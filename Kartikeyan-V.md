@@ -24,8 +24,12 @@ Kartikeyan V
  1. Found out that vga camera and SD interfacing is also possible.
  1. Partly finished documentation on multitasking will be uploading it soon.
 
- #  Date : 7/7/2016
+#Date : 7/7/2016
 1. Studied about SPI programming in ARM.
 1. Tried to understand the SPI communication in firebird V and how it is connected.
 1. Wrote code to receive the sensor data from the slave but nothing is being received.Also not both the slaves ar connected to master. There is UART communication between the two slaves and only 1 slave is connected to master using SPI1. So we have to data from both the slaves and give it to master.We are working on it now.
-     
+   
+# Date:11/7/16
+1. Wrote code for SPI and checked the transmitter and receiver FIFO. Tx FIFO transmitted the data which was the channel number of the ADC pin.
+1. Didn't Receive any data onn RxFIFO.
+1. End of the day achieved SPI and received the data from slave.   
