@@ -31,5 +31,6 @@ week 4
            * Started working on cruise control using available sensors(directly connected to LPC2148).
 * 9/7/16 : * Wrote code for SPI1 communication.
            * Checked the O/P of SCK1(From left expansion slot) on CRO => no clock observed.
-           * Code is stuck on checking if all data has been transmitted.   
+           * Code is stuck on checking if all data has been transmitted.  
+* 10/7/16 : *Found SPI code,obtained values of IR,need to check for other sensors values  and correct them. 
   
