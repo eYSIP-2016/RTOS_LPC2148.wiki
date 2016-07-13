@@ -37,5 +37,8 @@ week 4
             *  Checked the O/P of SCK1(From left expansion slot) on CRO => no clock observed.
             *  Code is stuck on checking if all data has been transmitted.  
 
-* 10/7/16 :* Found SPI code,obtained values of IR,need to check for other sensors values  and correct them. 
+* 11/7/16 :* Found SPI code,obtained values of IR,need to check for other sensors values  and correct them.
+* 12/7/16 :* All sensors producing readings.
+           * Wrote a state collector code which sends a string of hex values which denote sensor readings.
+           * Made sample code to display sensor values on LCD.
   
