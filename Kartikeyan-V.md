@@ -32,4 +32,9 @@ Kartikeyan V
 # Date:11/7/16
 1. Wrote code for SPI and checked the transmitter and receiver FIFO. Tx FIFO transmitted the data which was the channel number of the ADC pin.
 1. Didn't Receive any data onn RxFIFO.
-1. End of the day achieved SPI and received the data from slave.   
+1. End of the day achieved SPI and received the data from slave. 
+
+# Date:12/7/16
+1. Got the slave readings and displayed it on LCD.
+1. Partially wrote the code for Adaptive cruise control without RTOS using 8 IR sensors.
+1. The two IR's connected to the master are not giving proper readings hence planning on using sharp there.  
