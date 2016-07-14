@@ -41,4 +41,6 @@ week 4
 * 12/7/16 :* All sensors producing readings.
            * Wrote a state collector code which sends a string of hex values which denote sensor readings.
            * Made sample code to display sensor values on LCD.
-  
+* 13/7/16:
+         * Made basic adaptive cruise control using RTOS(i.e using Front sharp and 2 IR).
+         * Facing problem in using position encoders.
