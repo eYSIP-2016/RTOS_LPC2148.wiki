@@ -37,10 +37,14 @@ week 4
             *  Checked the O/P of SCK1(From left expansion slot) on CRO => no clock observed.
             *  Code is stuck on checking if all data has been transmitted.  
 
-* 11/7/16 :* Found SPI code,obtained values of IR,need to check for other sensors values  and correct them.
-* 12/7/16 :* All sensors producing readings.
+*  11/7/16 :* Found SPI code,obtained values of IR,need to check for other sensors values  and correct them.
+*  12/7/16 :* All sensors producing readings.
            * Wrote a state collector code which sends a string of hex values which denote sensor readings.
            * Made sample code to display sensor values on LCD.
-* 13/7/16:
+*  13/7/16:
          * Made basic adaptive cruise control using RTOS(i.e using Front sharp and 2 IR).
          * Facing problem in using position encoders.
+*  14/7/16:
+         * Made cruize control using 5 IR's and 1 sharp.
+         * Trying alternative methods for getting data from position encoders.
+         
