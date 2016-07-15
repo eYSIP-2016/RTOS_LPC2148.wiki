@@ -37,4 +37,11 @@ Kartikeyan V
 # Date:12/7/16
 1. Got the slave readings and displayed it on LCD.
 1. Partially wrote the code for Adaptive cruise control without RTOS using 8 IR sensors.
-1. The two IR's connected to the master are not giving proper readings hence planning on using sharp there.  
+1. The two IR's connected to the master are not giving proper readings hence planning on using sharp there. 
+
+# Date:13/7/16 & 14/7/16
+1. Wrote a collision avoidance code using all the 8 sensors for both normal and RTOS to show the difference.
+1. The bot using C code doesn't move but the bot using RTOS moves around freely and avoids the obstacles most of the time.
+1. There is a problem, sometimes the bot collides because of the blindspot in the sharp sensors.
+1. Tried to use IR sensors but the IR's are not giving output as required.
+1. Trying to tune the sensors, so that it can totally avoid all obstacles.   
