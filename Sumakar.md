@@ -47,4 +47,13 @@ week 4
 *  14/7/16:
          * Made cruize control using 5 IR's and 1 sharp.
          * Trying alternative methods for getting data from position encoders.
+* 15/7/16 : 
+         Working on
+         *Documentation .
+         *Adaptive cruize control .
+* 16/7/16:* Wrote a script file in python to 
+           1. Read data from a pre-decided serial port
+           2. Convert received hex values to int
+           3. Write them in a text file.
+          *unable to use infinite loop to read data
          
