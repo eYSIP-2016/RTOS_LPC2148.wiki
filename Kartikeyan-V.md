@@ -44,4 +44,12 @@ Kartikeyan V
 1. The bot using C code doesn't move but the bot using RTOS moves around freely and avoids the obstacles most of the time.
 1. There is a problem, sometimes the bot collides because of the blindspot in the sharp sensors.
 1. Tried to use IR sensors but the IR's are not giving output as required.
-1. Trying to tune the sensors, so that it can totally avoid all obstacles.   
+1. Trying to tune the sensors, so that it can totally avoid all obstacles. 
+
+# Date: 15/7/16 to 17/7/16
+1. Made the collision avoidance robot and tuned the sensors.
+1. Still collides sometimes if it enters blind spot of the sharp sensors.
+1. Read about python GUI for reading the data from the serial as my partner is working with the state collector.
+1. Made documentation on Basics of RTOS and Multitasking and uploaded it on GIT.
+1. Started documentation on queue and context switching.
+  
