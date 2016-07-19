@@ -56,4 +56,7 @@ WEEK 5
            2. Convert received hex values to int
            3. Write them in a text file.
           *unable to use infinite loop to read data
+* 18/7/16 : *Working on documentation.
+            *Added task notification part to the documentation of semaphore
+
          
