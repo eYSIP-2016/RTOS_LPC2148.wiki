@@ -23,8 +23,8 @@ Week 3
 week 4
 
 *  4/7/16  :started researching/reading about rpi and python
-*  5/7/16  : Rpi idea withheld,started working for adaptive cruise control
-           found SD card can be Interfaced with the BOT.
+*  5/7/16  : * Rpi idea withheld,started working for adaptive cruise control
+           * found SD card can be Interfaced with the BOT.
 *  6/7/16  : Trying to understand user mannual for SPI interface.,tried to find and understand sample codes for SPI                                           interfaace,understood the logic .
 *  7/7/16  : 
            *  Trying SPI1 communication between LPC2148 and atmega 8.
@@ -49,16 +49,17 @@ WEEK 5
          * Trying alternative methods for getting data from position encoders.
 * 15/7/16 : 
          Working on
-         *Documentation .
-         *Adaptive cruize control .
+         * Documentation .
+         * Adaptive cruize control .
 * 16/7/16:* Wrote a script file in python to 
            1. Read data from a pre-decided serial port
            2. Convert received hex values to int
            3. Write them in a text file.
-          *unable to use infinite loop to read data
+          * unable to use infinite loop to read data
 
 Week 6
-* 18/7/16 : *Working on documentation.
-            *Added task notification part to the documentation of semaphore
-
+* 18/7/16 : * Working on documentation.
+            * Added task notification part to the documentation of semaphore
+* 19/7/16 : * Combined report in form of book uploaded,requested ma'am for review.
+            * Found IP of RPI and setup it on MobaXterm.  
          
