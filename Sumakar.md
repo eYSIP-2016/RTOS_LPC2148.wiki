@@ -60,6 +60,10 @@ WEEK 5
 Week 6
 * 18/7/16 : * Working on documentation.
             * Added task notification part to the documentation of semaphore
+
 * 19/7/16 : * Combined report in form of book uploaded,requested ma'am for review.
             * Found IP of RPI and setup it on MobaXterm.  
-         
+
+* 20/7/16 : * Working on report and proper commenting of code.
+            * Used atmega 2560's fi-py code to make one for LPC2148.
+            * Tried to commnicate serially with the bot by sending corresponding ascii values.          
