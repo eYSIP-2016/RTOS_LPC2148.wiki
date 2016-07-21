@@ -66,4 +66,7 @@ Week 6
 
 * 20/7/16 : * Working on report and proper commenting of code.
             * Used atmega 2560's fi-py code to make one for LPC2148.
-            * Tried to commnicate serially with the bot by sending corresponding ascii values.          
+            * Tried to commnicate serially with the bot by sending corresponding ascii values. 
+* 21/7/16 : * We completed and submitted "Book" on rtos.
+            * Tried to run python scipt on windows machine and was unable to rectify errors.
+            * ran the script in a virtual box and realised that the code was written for USB communication and since      LPC2148 only communicates serially.
