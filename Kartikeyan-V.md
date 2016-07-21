@@ -59,4 +59,5 @@ Kartikeyan V
 1. Designed state transition diagram and inserted images in report for better understanding.
 1. Tried to understand the fi-pi code.
 1. Tuned the collision avoidance project to reduce collision.
-1. Test run shows that the bot collides once or twice in 1 min 30 secs.  
+1. Test run shows that the bot collides once or twice in 1 min 30 secs.
+1. Difference between the collision avoidance using embedded c and RTOS is visible.   
