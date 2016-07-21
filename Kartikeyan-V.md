@@ -52,4 +52,11 @@ Kartikeyan V
 1. Read about python GUI for reading the data from the serial as my partner is working with the state collector.
 1. Made documentation on Basics of RTOS and Multitasking and uploaded it on GIT.
 1. Started documentation on queue and context switching.
-  
+
+# Date: 18/7/16 to 20/7/16
+1. Finished documentation on queue and context switching.
+1. Wrote project report
+1. Designed state transition diagram and inserted images in report for better understanding.
+1. Tried to understand the fi-pi code.
+1. Tuned the collision avoidance project to reduce collision.
+1. Test run shows that the bot collides once or twice in 1 min 30 secs.  
